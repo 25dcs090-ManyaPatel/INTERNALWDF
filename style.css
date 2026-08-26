@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #3c3c3c;
+}
+header{
+    background-color: #04304f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+header h1{
+    margin: 5px;
+}
+nav{
+    margin-top: 15px;
+}
+nav a{
+    color: rgb(250, 247, 247);
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px;
+}
+nav a:hover{
+    background-color: white;
+    color: #04304f;
+    border-radius: 5px;
+}
+section{
+    width: 90%;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+h2 {
+    text-align: center;
+    color: #07558c;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.club-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.club-card {
+    width: 30%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #fafafa;
+    box-shadow: 2px 2px 8px #ccc;
+}
+
+.club-card img {
+    width: 100%;
+    height: 150px;
+    border-radius: 5px;
+}
+
+.club-card h3 {
+    color: #07558c;
+}
+
+.club-card button {
+    background-color: #07558c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.club-card button:hover {
+    background-color: #043b63;
+}
+
+.gallery {
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 220px;
+    height: 150px;
+    border: 2px solid #07558c;
+    border-radius: 5px;
+}
+
+
+footer {
+    background-color: #07558c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
